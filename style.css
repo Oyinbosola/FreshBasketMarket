@@ -1,0 +1,283 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html{
+    font-size: 62.5%; /* 1rem = 10px */
+}
+
+body{
+    font-family: "League Spartan", sans-serif;
+    font-size: 1.6rem;
+}
+
+.navigation{
+    display: flex;
+    padding: 20px 30px;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.logo{
+    display: flex;
+    gap:5px;
+    align-items: center;
+}
+
+.logo-icon{
+    font-size: 30px;
+    color: #059669;
+}
+
+.navtab{
+    display: flex;
+    gap: 20px;
+}
+@media(max-width: 400px){
+    .navtab{
+        display: none;
+    }
+}
+
+.navtab li{
+    list-style: none;
+}
+
+.navtab a{
+    text-decoration: none;
+    color: #6b7280;
+}
+
+.btn{
+    text-decoration: none;
+    padding: 12px 20px;
+    background-color: #059669;
+    color: white;
+    border-radius: 7px;
+}
+
+.hero-box{
+    padding: 50px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hero-text {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    flex-basis: 50%;
+}
+
+.hero-p-one{
+    background-color: #e5e7eb;
+    color: #4b5563;
+    padding: 2px 10px;
+    width: fit-content;
+    border-radius: 15px;
+    font-size: 13px;
+}
+
+.hero-head{
+    font-size: 5rem;
+}
+@media(max-width: 900){
+    .hero-head{
+        font-size: 3rem;
+    }
+}
+@media(max-width: 400px){
+    .hero-head{
+        font-size: 3.1rem;
+    }
+}
+
+.hero-p-two{
+    color: #4b5563;
+}
+
+.hero-lists li{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 5px;
+    color: #4b5563;
+    font-size: 13px;
+}
+
+.hero-lists i{
+    color: #059669;
+}
+
+.sec-btn{
+    text-decoration: none;
+    padding: 12px 20px;
+    border: 1px solid #e5e7eb;
+    color: black;
+    border-radius: 7px;
+}
+
+.hero-btns{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.hero-image img{
+    width: 50rem;
+    height: 40rem;
+}
+@media (max-width: 1000px){
+    .hero-image img{
+        width: 40rem;
+        height: 30rem;
+    }
+}
+
+@media(max-width: 740px){
+    .hero-image{
+        display: none;
+    }
+    .hero-text{
+        flex-basis: 100%;
+    }
+}
+
+.How-it-works-box{
+    padding: 50px 30px;
+    background-color: #e0f2f1;
+}
+
+.How-it-works-head{
+    text-align: center;
+}
+
+.How-it-works-head p{
+    color: #4b5563;
+}
+.how-it-works-cards-box{
+    display: flex;
+    margin-top: 40px;
+    gap: 30px;
+}
+@media(max-width: 640px){
+    .how-it-works-cards-box{
+        flex-direction: column;
+    }
+}
+
+.how-it-works-card{
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+    gap: 15px;
+}
+
+.how-it-works-card h4{
+}
+
+.card-icon{
+    display: flex;
+    background-color: #e0f2f1;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    color: #059669;
+    border-radius: 5px;
+}
+
+.everything-you-need-box{
+    padding: 50px 30px;
+}
+
+.everything-you-need-head{
+    text-align: center;
+}
+
+.everything-you-need-cards{
+    display: flex;
+    gap: 30px;
+    margin-top: 40px;
+}
+@media(max-width: 640px){
+    .everything-you-need-cards{
+        flex-direction: column;
+    }
+}
+
+.everything-you-need-card{
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    gap: 15px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+}
+
+.everything-you-need-card p{
+    color: #4b5563;
+}
+
+.everything-you-need-card li{
+    list-style: none;
+     color: #4b5563;
+}
+
+.create-account-box{
+    padding: 50px 30px;
+    background-color: #e0f2f1;
+}
+
+.create-account-texts{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background-color: #059669;
+    padding: 40px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.create-account-texts a{
+    text-decoration: none;
+    padding: 12px 20px;
+    background-color: white;
+    color: black;
+    border-radius: 7px;
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.create-account-texts h2{
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.create-account-texts p{
+    font-size: 15px;
+    color: rgba(255,255,255,0.9);
+}
+
+footer{
+    display: flex;
+    padding: 40px 30px;
+    border-top: 1px solid #e5e7eb;
+    margin-top: 40px;
+    justify-content: space-between;
+}
+@media(max-width: 500px){
+    .footer p{
+        font-size: 0.5rem;
+    }
+}
